@@ -58,6 +58,7 @@ author:
   name: "Edgar Hiram Cabrales Orona"
   avatar: "/assets/images/bio-photo.jpg"
   bio: "Biochemist who likes programming and enjoy computers"
+  location: "Durango,México"	
   links:
     - label: "Email"
       icon: "fas fa-fw fa-envelope"

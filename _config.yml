@@ -58,3 +58,10 @@ author:
   name: "Edgar Hiram Cabrales Orona"
   avatar: "/assets/images/bio-photo.jpg"
   bio: "Biochemist who likes programming and enjoy computers"
+  links:
+    - label: "Email"
+      icon: "fas fa-fw fa-envelope"
+      url: "mailto:edgar8j@hotmail.com"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/P4r7iv4l"

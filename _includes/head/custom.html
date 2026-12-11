@@ -1,0 +1,12 @@
+<link rel="stylesheet" href="{{ '/assets/css/dark.css' | relative_url }}" id="dark-css" media="not all">
+<script>
+  (function () {
+    var theme = null;
+    try { theme = localStorage.getItem('theme'); } catch (e) {}
+    if (!theme) {
+      theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    document.getElementById('dark-css').media = theme === 'dark' ? 'all' : 'not all';
+    document.documentElement.setAttribute('data-theme', theme);
+  })();
+</script>

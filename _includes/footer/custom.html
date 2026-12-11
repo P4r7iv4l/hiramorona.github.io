@@ -1,0 +1,26 @@
+<button id="theme-toggle" type="button" aria-label="Cambiar entre modo claro y oscuro"></button>
+<style>
+  #theme-toggle {
+    position: fixed; bottom: 1rem; right: 1rem; z-index: 1000;
+    padding: 0.4em 0.8em; border: 1px solid currentColor; border-radius: 4px;
+    background: transparent; color: inherit; cursor: pointer;
+    font-family: inherit; font-size: 0.8em; opacity: 0.8;
+  }
+  #theme-toggle:hover { opacity: 1; }
+</style>
+<script>
+  (function () {
+    var btn = document.getElementById('theme-toggle');
+    var css = document.getElementById('dark-css');
+    function current() { return document.documentElement.getAttribute('data-theme'); }
+    function render() { btn.textContent = current() === 'dark' ? '☀ claro' : '☾ oscuro'; }
+    btn.addEventListener('click', function () {
+      var next = current() === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      css.media = next === 'dark' ? 'all' : 'not all';
+      try { localStorage.setItem('theme', next); } catch (e) {}
+      render();
+    });
+    render();
+  })();
+</script>

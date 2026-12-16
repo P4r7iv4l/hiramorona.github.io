@@ -69,3 +69,8 @@ author:
     - label: "Twitter"
       icon: "fab fa-fw fa-twitter-square"
       url: "https://x.com/cabrales_e39215?s=11"	
+
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/

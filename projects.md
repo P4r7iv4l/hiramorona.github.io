@@ -7,7 +7,7 @@ author_profile: true
 
 <style>
   .proj-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; margin-top: 1.5rem; }
-  .proj-card { position: relative; display: flex; flex-direction: column; gap: 0.5rem; padding: 1rem 1.1rem; border: 1px solid rgba(128, 128, 128, 0.35); border-radius: 4px; transition: transform 0.15s, border-color 0.15s; }
+  .proj-card { position: relative; display: flex; flex-direction: column; gap: 0.5rem; padding: 1rem 1.1rem; border: 2px solid rgba(128, 128, 128, 0.5); border-radius: 4px; transition: transform 0.15s, border-color 0.15s; }
   .proj-card:hover { transform: translateY(-2px); border-color: rgba(128, 128, 128, 0.9); }
   .proj-meta { display: flex; justify-content: space-between; font-family: monospace; font-size: 0.75em; opacity: 0.7; }
   .proj-card a.proj-title { color: inherit; text-decoration: none; font-weight: 600; font-size: 1.05em; line-height: 1.3; }

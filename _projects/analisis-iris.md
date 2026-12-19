@@ -1,13 +1,13 @@
 ---
 layout: single
-title: "Análisis del dataset Iris"
+title: "Analysis of the Iris dataset 🌺"
 date: 2026-12-15
 tags: [Python, Machine Learning, scikit-learn]
 # demo: "https://enlace-a-una-demo.com"
 author_profile: true
 ---
 
-Exploración y clasificación del dataset Iris con Python.
+analysis of the Iris dataset.
 
 ## Qué hice
 

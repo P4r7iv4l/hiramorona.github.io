@@ -1,13 +1,13 @@
 ---
 layout: single
-title: "Análisis del dataset Iris"
-date: 2026-12-15
-tags: [Python, Machine Learning, scikit-learn]
+title: "Juego en el navegador con Javascript 👾"
+date: 2025-12-18
+tags: [Javascript, Videogame, scikit-learn]
 # demo: "https://enlace-a-una-demo.com"
 author_profile: true
 ---
 
-Exploración y clasificación del dataset Iris con Python.
+A small game programmed in Javascript
 
 ## Qué hice
 
